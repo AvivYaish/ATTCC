@@ -8,7 +8,7 @@ Play around with the demo: <https://aviv.yai.sh/ATTCC/>
 
 ![A tour showcasing some of the supported features.](pics/live-tour.gif)
 
-![Works on mobile phones, in both portrait and landscape.](pics/demo-mobile.gif)
+![Works on mobile phones, in both portrait and landscape.](pics/mobile-demo.gif)
 
 ![Month and week views with Hebrew dates, holiday calendars, and both sidebars](pics/dual-month-week.png)
 
