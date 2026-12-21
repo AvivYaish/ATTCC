@@ -3,3 +3,19 @@ A single HTML file with a calendar, address book, team meeting scheduler, world 
 The app can be used directly from the .html file or installed as a PWA, everything is fully local and nothing is sent to any server.
 
 Play around with the demo: <https://aviv.yai.sh/ATTCC>
+
+<center>
+
+![A tour showcasing some of the supported features.](pics/desktop-tour.gif)
+
+![Works on mobile phones, in both portrait and landscape.](pics/phone-tour.gif)
+
+![The app has a built-in meeting scheduler.](pics/desktop-find-a-time.png)
+
+![Advanced search features, dark mode.](pics/desktop-dark-advanced-search.png)
+
+![The Markwhen code editor provides auto-complete suggestions, including fixes for errors.](pics/phone-code-suggestions.png)
+
+![Search on phone, dark mode.](pics/phone-dark-action-bar.png)
+
+</center>
